@@ -6,7 +6,7 @@ import numpy as np
 from datetime import datetime
 
 
-df = pd.read_csv("customer.csv")  
+df = pd.read_csv("data/customer.csv")  
 
 
 if 'Purchase_Date' in df.columns:
